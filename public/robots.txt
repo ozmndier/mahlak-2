@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /seller/dashboard
+Disallow: /admin/dashboard
+Disallow: /account
+Disallow: /messages
+Sitemap: /sitemap.xml

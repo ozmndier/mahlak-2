@@ -1,0 +1,6 @@
+{
+  "name": "محلّك | MAHLAK",
+  "description": "منصة تسوق متعددة المتاجر تجمع البائعين المحليين والمتاجر المستقلة في سوق رقمي واحد مجاني بالكامل. A free, bilingual multi-vendor marketplace connecting local stores and shoppers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

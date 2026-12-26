@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F4C3A"/>
+  <rect x="28" y="28" width="456" height="456" rx="90" stroke="#B59454" stroke-opacity="0.45" stroke-width="4"/>
+  <!-- Architectural arch storefront motif -->
+  <path d="M136 364V232C136 165.726 189.726 112 256 112C322.274 112 376 165.726 376 232V364" stroke="#F7F6F2" stroke-width="26" stroke-linecap="round"/>
+  <path d="M188 364V242C188 204.445 218.445 174 256 174C293.555 174 324 204.445 324 242V364" stroke="#B59454" stroke-width="18" stroke-linecap="round"/>
+  <line x1="112" y1="364" x2="400" y2="364" stroke="#F7F6F2" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="256" cy="288" r="22" fill="#F7F6F2"/>
+</svg>

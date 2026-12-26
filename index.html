@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>محلّك | MAHLAK – سوق المتاجر المحلية المتعدد</title>
+    <meta
+      name="description"
+      content="اكتشف المتاجر المحلية، تصفح المنتجات، وتسوق بسهولة عبر محلّك — منصة متعددة البائعين مجانية بالكامل بالعربية والإنجليزية."
+    />
+    <meta property="og:title" content="محلّك | MAHLAK – سوق المتاجر المحلية المتعدد" />
+    <meta
+      property="og:description"
+      content="كل ما تبحث عنه، في محلّك. اكتشف المتاجر المحلية، أنشئ متجرك مجاناً، وتواصل مع البائعين مباشرة."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MAHLAK | محلّك" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="محلّك | MAHLAK – Everything You Need, All in One Place" />
+    <meta
+      name="twitter:description"
+      content="A modern bilingual multi-vendor marketplace connecting local sellers and shoppers, completely free to use."
+    />
+
+    <!-- PWA & Mobile -->
+    <meta name="theme-color" content="#0F4C3A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="محلّك" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+
+    <!-- Typography: IBM Plex Sans Arabic + Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "محلّك | MAHLAK",
+        "alternateName": "MAHLAK Marketplace",
+        "description": "A bilingual Arabic and English multi-vendor marketplace empowering local businesses to open online stores for free.",
+        "inLanguage": ["ar", "en"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
